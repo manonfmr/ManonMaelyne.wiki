@@ -1,9 +1,26 @@
 ## Nom de l'application ou du projet
-Notre application se nomme ChicoutExplore
+Notre application se nomme ChicoutExplore.
+
 ## Concept général
+Il s'agit d'une application mobile qui permet d'obtenir toutes les informations nécessaires pour voyager en tant qu'étudiant autour de la ville de Chicoutimi, au Canada. Le but est de proposer des bons plans étudiants, des idées d'activités à faire entre amis, ainsi que des rencontres possibles avec d'autres étudiants.
+La plateforme contient des retours d'expérience des internautes sur leurs expériences personnelles.
+Une carte sera accessible avec chaque lieu intéressant à visiter. Par la suite, en fonction de l'avancement du projet, il sera possible de planifier un trajet (principe de Waze, Google Maps, etc.).
+
 ## Caractéristiques principales (fonctionnalités)
+* Consulter la carte
+* Rechercher/sélectionner une activité et accéder aux informations correspondantes
+* Consulter les retours d'expérience
+* Ajouter un retour d'expérience (lieux, activités, prix, avis, etc.)
+* Créer une annonce pour étudiants afin de planifier une activité à Chicoutimi
+* Connexion / Inscription
+(Selon l'ordre de priorité, en fonction du temps disponible)
+
 ## Existant, concurrence, compétition
+Nous nous sommes inspirés d'autres applications telles que Waze (idée de collaboration entre internautes) ou TripAdvisor (organisation de voyages). Cependant, notre application est spécifique aux étudiants et à la ville de Chicoutimi et ses alentours.
+
 ## Public cible
+Notre public cible est principalement constitué des étudiants venant vivre à Chicoutimi pour une longue période (minimum un trimestre). Cela peut également être intéressant pour d'autres voyageurs qui visitent la région.
+
 ## Flux d'utilisation
 ## Croquis
 ## Prototype fil de fer
