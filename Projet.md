@@ -24,7 +24,14 @@ Comme applications existante qui ressemble il y a :
 * TripAdvisor (Application d'organisation de voyage)
 
 ## Public cible
-Notre public cible est principalement constitué des étudiants venant vivre à Chicoutimi pour une longue période (minimum un trimestre). Cela peut également être intéressant pour d'autres voyageurs qui visitent la région.
+Notre public cible est principalement constitué des étudiants venant vivre à Chicoutimi pour une longue période (minimum un trimestre).   
+Voici la persona de cette cible : 
+![image](https://github.com/user-attachments/assets/2dd0d473-bce3-47c2-bc50-7f35b8ad58de)
+
+Cela peut également être intéressant pour d'autres personne qui souhaite visiter la région.  
+Voici une seconde persona pour une autre cible : 
+![image](https://github.com/user-attachments/assets/a39b70e1-3348-4745-98c1-d141525dfe94)
+
 
 ## Flux d'utilisation
 ## Croquis
