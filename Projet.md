@@ -18,10 +18,10 @@ Une carte sera accessible avec chaque lieu intéressant à visiter. Par la suite
 ## Existant, concurrence, compétition
 Nous nous sommes inspirés d'autres applications telles que Waze (idée de collaboration entre internautes) ou TripAdvisor (organisation de voyages). Cependant, notre application est spécifique aux étudiants et à la ville de Chicoutimi et ses alentours.
 
-Comme applications existante qui ressemble il y a : 
-*Yelp (permet de trouver un restaurant comme un dentiste)
-*Foursquare (permet de trouver des lieux a où manger mais aussi des activités pour un grand nombre de ville)
-*TripAdvisor (Application d'organisation de voyage)
+Comme applications existante qui ressemble il y a :  
+* Yelp (permet de trouver un restaurant comme un dentiste)
+* Foursquare (permet de trouver des lieux a où manger mais aussi des activités pour un grand nombre de ville)
+* TripAdvisor (Application d'organisation de voyage)
 
 ## Public cible
 Notre public cible est principalement constitué des étudiants venant vivre à Chicoutimi pour une longue période (minimum un trimestre). Cela peut également être intéressant pour d'autres voyageurs qui visitent la région.
