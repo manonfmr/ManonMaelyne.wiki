@@ -36,7 +36,7 @@ Voici une seconde persona pour une autre cible :
 ## Flux d'utilisation
 
 Voici le flux d'utilisation de notre application : 
-![image](https://github.com/user-attachments/assets/a1112d28-a4eb-47e1-9bdc-3dc32ebb87f9)
+![image](https://github.com/user-attachments/assets/9f2df36f-937c-4e59-800c-8f10318f59ea)
 
 Le chemin en rouge représente le chemin idéal.
 ## Croquis
