@@ -47,5 +47,15 @@ On a réalisées des croquis pour deux interfaces différentes, pour chaque inte
 * La page d'accueil :  
 ![20240930_093809](https://github.com/user-attachments/assets/c5ac48f3-6874-40ec-bd88-9b21c7d52770)
 
-
 ## Prototype fil de fer
+
+Voici les prototypes fil de fer pour le chemin idéal de notre application :   
+* La page principale :  
+![image](https://github.com/user-attachments/assets/8f44b3fe-dc78-4f9a-888b-f97d15666faf)
+
+* La page d'un activité :   
+![image](https://github.com/user-attachments/assets/f4bea65b-e161-4e4c-87a0-90825ed29a83)
+
+* Le formulaire pour donner son avis :  
+![image](https://github.com/user-attachments/assets/fda239f4-c677-439f-913e-5e8caa477b78)
+
