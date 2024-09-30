@@ -40,4 +40,12 @@ Voici le flux d'utilisation de notre application :
 
 Le chemin en rouge représente le chemin idéal.
 ## Croquis
+On a réalisées des croquis pour deux interfaces différentes, pour chaque interface il y a trois croquis différent pour explorer toutes les options réalisable :  
+* La page d'affichage des resultats d'une recherche   
+![20240930_093340](https://github.com/user-attachments/assets/e6986baf-505a-4ed2-ab43-f897f3db5ed9)
+
+* La page d'accueil :  
+![20240930_093809](https://github.com/user-attachments/assets/c5ac48f3-6874-40ec-bd88-9b21c7d52770)
+
+
 ## Prototype fil de fer
