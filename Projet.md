@@ -19,7 +19,7 @@ Une carte sera accessible avec chaque lieu intéressant à visiter. Par la suite
 Nous nous sommes inspirés d'autres applications telles que Waze (idée de collaboration entre internautes) ou TripAdvisor (organisation de voyages). Cependant, notre application est spécifique aux étudiants et à la ville de Chicoutimi et ses alentours.
 
 Comme applications existante qui pourrait aussi y ressembler il y a :  
-* Yelp (permet de trouver un restaurant comme un dentiste)
+* Yelp (permet de trouver n'importe quel service tel qu'un restaurant, un dentiste...)
 * Foursquare (permet de trouver des lieux a où manger mais aussi des activités pour un grand nombre de ville)
 
 
