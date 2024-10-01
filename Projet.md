@@ -20,7 +20,7 @@ Nous nous sommes inspirés d'autres applications telles que Waze (idée de colla
 
 Comme applications existante qui pourrait aussi y ressembler il y a :  
 * Yelp (permet de trouver n'importe quel service tel qu'un restaurant, un dentiste...)
-* Foursquare (permet de trouver des lieux a où manger mais aussi des activités pour un grand nombre de ville)
+* Foursquare (permet de trouver des lieux pour se restaurer mais aussi des activités pour un grand nombre de ville)
 
 
 ## Public cible
