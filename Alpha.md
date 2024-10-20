@@ -13,10 +13,12 @@ Un Samsung Galaxy Z Flip4, il a pour dimension de 1080x2640 en px avec la versio
 ## Rapport d'avancement
 Voici toute les fonctionnalités à faire :   
 * Affichage de la carte sur la page centrale.
-* Création d'une base de données pour stocker les informations concernant les activités.
+* Utilisation d'une base de données.
+  * Stocker les informations concernant les activités
+  * Afficher les informations stocker
+  * Ajouter des nouvelles informations (activitées et avis)
 * Utilisation d'une capteur GPS
 * La fonctionnalité de recherche
-* Ajout à la base de données (activités ou avis)
 * Faire le design de l'application
 
 Les fonctionnalités réalisées :  
