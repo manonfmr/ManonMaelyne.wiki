@@ -3,7 +3,6 @@
 Voici toutes les fonctionnalités à réaliser :
 
 * Utilisation d'un capteur GPS
-* Fonctionnalité de recherche
 * Gestion des photos dans l'application
 * Conception du design de l'application (commencer mais à finir lorsque toutes les fonctionnalité réalisée)
 
@@ -11,13 +10,15 @@ Voici toutes les fonctionnalités à réaliser :
 
 * Header (menu haut)
 * Footer (menu bas)
-* Navigation via le footer
-* Structure des différentes pages (Accueil, page Activité, formulaire d'avis sur l'activité, formulaire d'ajout d'une activité, page résultat, page paramètres)
+* Navigation de l'application
+* Structure des différentes pages
 * Affichage de la carte sur la page centrale.
 * Utilisation d'une base de données :
   * Stocker les informations concernant les activités
   * Afficher les informations stockées 
   * Ajouter de nouvelles informations (utilisation d'un plugin pour récupéré les coordonnées a partir d'une adresse)
+* Fonctionnalité de recherche
+* Ajout et modifications des activités
 
 ## Modification
 Modification majeur :   
