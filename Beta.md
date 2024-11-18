@@ -20,7 +20,11 @@ Voici toutes les fonctionnalités à réaliser :
   * Ajouter de nouvelles informations (utilisation d'un plugin pour récupéré les coordonnées a partir d'une adresse)
 
 ## Modification
-
+Modification majeur :   
+Ajout d'un bouton flottant sur la carte pour ajouter une activité. Lors de la phase de conception, aucun choix définitif n'avait été arrêté concernant l'emplacement ni la forme que prendrait cette fonctionnalité.
+      
+Modification mineur :   
+Changement de l'affichage pour la fonction de recherche, on à décider de ne pas afficher de carte sur les resultat de la recherche.
 ## Scénario et questions 
 
 ### Scénario :  
