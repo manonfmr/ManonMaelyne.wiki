@@ -27,6 +27,7 @@ A faire idéalement :
 * Ajouter tous ce qui est compte 
   * Inscription/connextion _(limité la création d'activité et la complétations aux personnes connecter)_
   * Gérer les activités créée _(supprimer ou modifier les activités)_
+* Notification si la personne est proche d'une activité
 
 ## Tests d'utilisabilité
 
